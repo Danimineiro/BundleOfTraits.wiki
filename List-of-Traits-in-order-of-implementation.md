@@ -1,30 +1,30 @@
-* Misanthrope
-* Dysgeusia
-* Eclectic Palate
-* Pacifist
-* Narcoleptic
-* Pyrophobia
-* Fast Metabolism
-* Slow Metabolism
-* Nyctophobia
-* Strong Body
-* Weak Body
-* Sleepyhead
-* Loves the Heat
-* Loves the Cold
-* Loves Sleeping
-* Apathetic
-* Pluviophile
-* Early Bird
-* Vulgar
-* Communal
-* Comedian
-* Moody
-* Sadist
-* Gregarious
-* Chinophile
-* Entomophobia
-* Entomophagous
-* Claustrophobia
-* Gun Crazy
-* Congenital Analgesia
+* [Misanthrope](Misanthrope)
+* [Dysgeusia](Dysgeusia)
+* [Eclectic Palate](Eclectic-Palate)
+* [Pacifist](Pacifist)
+* [Narcoleptic](Narcoleptic)
+* [Pyrophobia](Pyrophobia)
+* [Fast Metabolism](Fast-Metabolism)
+* [Slow Metabolism](Slow-Metabolism)
+* [Nyctophobia](Nyctophobia)
+* [Strong Body](Strong-Body)
+* [Weak Body](Weak-Body)
+* [Sleepyhead](Sleepyhead)
+* [Loves the Heat](Loves-the-Heat)
+* [Loves the Cold](Loves-the-Cold)
+* [Loves Sleeping](Loves-Sleeping)
+* [Apathetic](Apathetic)
+* [Pluviophile](Pluviophile)
+* [Early Bird](Early-Bird)
+* [Vulgar](Vulgar)
+* [Communal](Communal)
+* [Comedian](Comedian)
+* [Moody](Moody)
+* [Sadist](Sadist)
+* [Gregarious](Gregarious)
+* [Chinophile](Chinophile)
+* [Entomophobia](Entomophobia)
+* [Entomophagous](Entomophagous)
+* [Claustrophobia](Claustrophobia)
+* [Gun Crazy](Gun-Crazy)
+* [Congenital Analgesia](Congenital-Analgesia)
